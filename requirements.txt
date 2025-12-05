@@ -1,0 +1,8 @@
+# Telegram Bot Framework
+pyTelegramBotAPI
+# System utilities for process monitoring (used for psutil)
+psutil
+# HTTP requests (used for Flask keep-alive and error handling)
+requests
+# Web microframework (used for Flask keep-alive)
+Flask

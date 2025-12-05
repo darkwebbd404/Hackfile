@@ -45,7 +45,7 @@ def keep_alive():
 
 # --- Configuration ---
 TOKEN = '8376747054:AAHzq8CG-rwN8EIeLdJE3fFr3kgB5O1vSOw'
-OWNER_ID = 
+OWNER_ID = 6632157651
 ADMIN_ID = 8131326945
 YOUR_USERNAME = '@HF_OFC'
 UPDATE_CHANNEL = 'https://t.me/H4CK_FIRE_OFC'
